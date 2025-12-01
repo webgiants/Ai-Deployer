@@ -1,0 +1,5 @@
+{
+  "name": "AI Model Deployer",
+  "description": "An application to manage and deploy Hugging Face AI models. Users can add models, simulate deployment to generate API keys, and test the deployed models via a simple interface.",
+  "requestFramePermissions": []
+}
